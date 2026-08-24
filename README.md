@@ -140,7 +140,7 @@ flowchart TD
 支持 **VLESS**、**Trojan**、**VMess** 三种协议，传输层可选 **WebSocket** 或 **XHTTP**。
 
 <div align="center">
-<img src="docs/ui-protocol-xhttp.jpg" width="820" alt="协议与传输设置">
+<img src="docs/ui-protocol-xhttp.jpg" width="860" alt="协议与传输设置">
 </div>
 
 ### XHTTP 的 mode 怎么选
@@ -165,7 +165,7 @@ mihomo 也仅对 VLESS 开放 `xhttp`。
 ## 客户端支持矩阵
 
 <div align="center">
-<img src="docs/ui-clients-xhttp.jpg" width="880" alt="选中 XHTTP 时不支持的客户端会被置灰">
+<img src="docs/ui-clients-xhttp.jpg" width="860" alt="选中 XHTTP 时不支持的客户端会被置灰">
 </div>
 
 | 客户端 | 内核 | WS | XHTTP | 订阅来源 |
