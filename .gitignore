@@ -1,0 +1,16 @@
+# 本机编辑器 / 工具配置
+.claude/
+.vscode/
+.idea/
+
+# 本地调试与截图脚本产生的临时文件
+.dev-server.mjs
+.dev-worker.mjs
+.shots.mjs
+.verify.mjs
+.dev.log
+
+# 系统与依赖
+node_modules/
+.DS_Store
+Thumbs.db
